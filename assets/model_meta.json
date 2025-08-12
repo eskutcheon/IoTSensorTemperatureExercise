@@ -1,0 +1,14 @@
+{
+  "features": [
+    "temp_lag1",
+    "humidity",
+    "light"
+  ],
+  "target": "temp",
+  "feature_means": {
+    "temp_lag1": 22.453987972488843,
+    "humidity": 60.51171743663275,
+    "light": 0
+  },
+  "notes": "Model predicts temp[t] from [temp[t-1], humidity[t], light[t]]."
+}
